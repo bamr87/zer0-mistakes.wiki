@@ -1,1 +1,1 @@
-test
+[Home](https://github.com/bamr87/zer0-mistakes) • [RubyGems](https://rubygems.org/gems/jekyll-theme-zer0) • [Issues](https://github.com/bamr87/zer0-mistakes/issues) • [Discussions](https://github.com/bamr87/zer0-mistakes/discussions) • MIT License
